@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tom影院_高清在线观影平台_私人影院影单推荐</title>
+<meta name="description" content="tom影院是专注中文用户的影院级观影平台，提供高清影片在线观看、专题影单推荐、影评解读与私人观影清单服务，随时随地开启沉浸式大屏观影体验。">
+<meta name="keywords" content="tom影院,高清在线观影,tom影院影单,私人影院,影院观影平台">
+<meta name="theme-color" content="#0d1b2a">
+<meta property="og:title" content="tom影院_高清在线观影平台_私人影院影单推荐">
+<meta property="og:description" content="tom影院聚合院线热片、经典修复与独立新作，支持清晰片源分类、专题影单与影评解读。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-2:#15c6b3;
+  --ink:#0f1c2e;
+  --ink-2:#334a66;
+  --muted:#6b7d95;
+  --line:#dbe4ef;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --gold:#f0b429;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,28,46,.08);
+  --max:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.3rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;
+  box-shadow:0 6px 16px rgba(31,111,235,.35);
+}
+.logo .accent{color:var(--brand)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .75rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:#eaf1fd;color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:#eaf1fd;border:1px solid var(--line);color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.2rem;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 80% -10%,rgba(21,198,179,.18),transparent 60%),
+    radial-gradient(900px 400px at 5% 0%,rgba(31,111,235,.20),transparent 60%),
+    linear-gradient(160deg,#0d1b2a,#123252 55%,#0d1b2a);
+  color:#fff;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  padding:.35rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.4px;color:#d8ebff;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;margin:1rem 0 .9rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#5fe3d0}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#c7d9ee;max-width:36em;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.5rem;border-radius:12px;
+  font-weight:600;font-size:.98rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#3d8bff);color:#fff;box-shadow:0 10px 24px rgba(31,111,235,.4)}
+.btn-primary:hover{box-shadow:0 14px 30px rgba(31,111,235,.5)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats .num{font-size:1.6rem;font-weight:800;color:#5fe3d0;line-height:1.2}
+.hero-stats .lb{font-size:.82rem;color:#a9c2dc}
+.hero-poster{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 30px 70px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18);
+  animation:float 7s ease-in-out infinite;
+}
+.hero-poster img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-poster .cap{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1.1rem .9rem;
+  background:linear-gradient(transparent,rgba(6,14,26,.85));
+  font-size:.9rem;color:#e6f1ff;
+}
+.hero-poster .cap strong{display:block;font-size:1.05rem;color:#fff}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4rem) 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-tag{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;color:var(--brand);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.45rem,2.8vw,2rem);margin:.4rem 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--muted);margin:0}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:.88rem;cursor:pointer;transition:all .2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,235,.28)}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  padding:.5rem .9rem;border-radius:10px;border:1px solid var(--line);font-size:.9rem;min-width:180px;
+  font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.15)}
+.search-box button{
+  padding:.5rem 1rem;border-radius:10px;border:none;background:var(--ink);color:#fff;font-size:.88rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d7f5}
+.card-thumb{position:relative;overflow:hidden;background:#dfe8f5}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-thumb .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(13,27,42,.8);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .7rem;font-size:.82rem;
+  color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:#f2f7ff}
+.mini-btn.on{background:#eafaf6;border-color:var(--brand-2);color:#0e8f80}
+.mini-btn.liked{background:#fdeeee;border-color:#e2625e;color:#c3372f}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* feature strip */
+.strip{
+  background:linear-gradient(120deg,#0d1b2a,#16406a);
+  color:#e8f2ff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;
+}
+.strip .item h3{margin:0 0 .4rem;font-size:1.02rem;color:#5fe3d0}
+.strip .item p{margin:0;font-size:.9rem;color:#b8cee6}
+
+/* article / review */
+.review-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.4rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,2.5vw,1.7rem)}
+.panel h3{margin-top:0}
+.panel p{color:var(--ink-2);font-size:.95rem}
+.quote{
+  border-left:4px solid var(--brand-2);background:#f0fbf9;padding:.9rem 1.1rem;border-radius:0 12px 12px 0;
+  color:#134b47;font-size:.93rem;margin:1rem 0;
+}
+.clean-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.clean-list li{padding-left:1.7rem;position:relative;font-size:.93rem;color:var(--ink-2)}
+.clean-list li::before{
+  content:"▸";position:absolute;left:0;top:0;color:var(--brand);font-weight:700;
+}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ic{color:var(--brand);transition:transform .25s;flex:none}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#0f9d8f);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+}
+.cta h2{margin:.2rem 0 .7rem;font-size:clamp(1.4rem,2.8vw,2rem)}
+.cta p{color:#e4f6ff;max-width:44em;margin:0 auto 1.5rem;font-size:.98rem}
+.cta .btn-primary{background:#fff;color:var(--brand);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.cta .btn-primary:hover{background:#f2fbff}
+
+/* footer */
+.site-footer{background:#0d1b2a;color:#a9c2dc;padding:clamp(2.2rem,4vw,3rem) 0 1.4rem;margin-top:clamp(2rem,4vw,3.5rem)}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a{color:#a9c2dc;font-size:.9rem;display:block;padding:.18rem 0}
+.site-footer a:hover{color:#5fe3d0;text-decoration:none}
+.site-footer p{font-size:.88rem;margin:.5rem 0 0;max-width:30em}
+.foot-logo{color:#fff;font-weight:800;font-size:1.2rem;display:flex;align-items:center;gap:.5rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#0d1b2a;color:#fff;padding:.7rem 1.3rem;border-radius:12px;font-size:.9rem;z-index:120;
+  box-shadow:0 14px 34px rgba(0,0,0,.28);transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(13,27,42,.6);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.modal h3{margin:0 0 .6rem}
+.modal p{color:var(--muted);font-size:.92rem;margin:.3rem 0}
+.modal .close{margin-left:auto;display:block;border:none;background:#eef4ff;color:var(--brand);border-radius:9px;padding:.35rem .7rem;cursor:pointer;font-size:.85rem;font-family:inherit}
+.modal textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.9rem;resize:vertical;margin-top:.6rem}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:100;
+  box-shadow:0 10px 24px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-poster{order:-1}
+  .strip{grid-template-columns:repeat(2,1fr)}
+  .review-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 1rem 1rem;gap:.15rem;
+    box-shadow:0 14px 30px rgba(15,28,46,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem}
+  .nav-toggle{display:block}
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .strip{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .foot-bottom{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"tom影院",
+  "url":"https://www.tomcinema.example/",
+  "description":"tom影院是专注中文用户的影院级观影平台，提供高清影片在线观看、专题影单推荐、影评解读与私人观影清单服务。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"tom影院",
+    "logo":{"@type":"ImageObject","url":"https://www.tomcinema.example/logo.png"}
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tomcinema.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="tom影院首页">
+      <span class="logo-mark" aria-hidden="true">T</span>
+      <span>tom<span class="accent">影院</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#hot">热映片单</a>
+      <a href="#filters">分类筛选</a>
+      <a href="#features">观影体验</a>
+      <a href="#reviews">影评解读</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入 tom影院</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">◆ 影院级清晰片源 · 每晚 20:00 更新</span>
+        <h1>在 <em>tom影院</em>，把客厅变成你的私人影院</h1>
+        <p class="lead">tom影院为中文观众整合院线热片、经典修复与独立新作，提供高清在线观影、主题影单、影评解读与可收藏的观影清单。无论你追求大片的沉浸感，还是想重温被时间打磨过的好故事，这里都有一套适合你的观影方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">浏览本期片单</a>
+          <a class="btn btn-ghost" href="#filters">按类型挑选</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="num">12,600+</div><div class="lb">精编片源条目</div></div>
+          <div><div class="num">480</div><div class="lb">期主题影单</div></div>
+          <div><div class="num">96.4%</div><div class="lb">播放流畅度</div></div>
+        </div>
+      </div>
+      <figure class="hero-poster" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="tom影院私人观影空间里的大屏幕与暖色灯光" loading="lazy" width="1200" height="750">
+        <figcaption class="cap"><strong>影院模式 2.0</strong>自动调暗环境光，让画面层次更接近影院银幕</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="hot">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Now Showing</span>
+        <h2>tom影院本期热映片单</h2>
+        <p>以下内容由 tom 影院选片组在影片节奏、画面质感与叙事完整度三个维度上综合评定，适合家庭大屏与移动端两种观影场景。点击收藏即可加入个人观影清单。</p>
+      </div>
+      <div class="grid grid-3" id="hotGrid">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="tom影院热映片单中的城市夜景电影画面" loading="lazy" width="800" height="500">
+            <span class="tag">剧情 · 修复版</span>
+          </div>
+          <div class="card-body">
+            <h3>《长夜未央》4K 修复版</h3>
+            <p>一部被重新调色的九十年代城市电影，修复后暗部细节明显提升。在 tom影院的影院模式下观看，霓虹与雨夜的反差更接近当年胶片放映的观感。</p>
+            <div class="card-meta"><span>片长 118 分钟</span><span>评分 8.9</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button">♡ 喜欢 <span class="cnt">128</span></button>
+              <button class="mini-btn js-fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=800&q=70" alt="tom影院独立新作片中人物在海边的镜头" loading="lazy" width="800" height="500">
+            <span class="tag">独立新作</span>
+          </div>
+          <div class="card-body">
+            <h3>《潮汐之后》</h3>
+            <p>低成本却极耐心的海港故事，长镜头调度克制。tom影院为它准备了单独的声轨说明，建议佩戴耳机观看，海浪层次会被完整保留。</p>
+            <div class="card-meta"><span>片长 94 分钟</span><span>评分 8.4</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button">♡ 喜欢 <span class="cnt">76</span></button>
+              <button class="mini-btn js-fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="tom影院科幻提名影片中的太空舱光影场景" loading="lazy" width="800" height="500">
+            <span class="tag">科幻 · 高分</span>
+          </div>
+          <div class="card-body">
+            <h3>《轨道回声》</h3>
+            <p>硬科幻外壳下的家庭叙事，声音设计是最大亮点。tom影院提供标准与低带宽两档清晰度，移动网络下会自动切换到更稳的码率。</p>
+            <div class="card-meta"><span>片长 132 分钟</span><span>评分 9.1</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button">♡ 喜欢 <span class="cnt">204</span></button>
+              <button class="mini-btn js-fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70" alt="tom影院经典喜剧中剧场舞台的暖光场景" loading="lazy" width="800" height="500">
+            <span class="tag">经典喜剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《彩排人生》</h3>
+            <p>被影迷反复重看的舞台型喜剧，节奏明快、台词密度高。tom影院在片头增加了二十分钟的创作背景导读，适合第一次接触的观众。</p>
+            <div class="card-meta"><span>片长 101 分钟</span><span>评分 8.2</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button">♡ 喜欢 <span class="cnt">58</span></button>
+              <button class="mini-btn js-fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="tom影院纪录片中的城市天际线与云层" loading="lazy" width="800" height="500">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>《一座城的三点钟》</h3>
+            <p>跟拍凌晨城市运转的纪录片，四条线索并行。tom影院提供分章节播放与大屏模式，适合慢慢看，也适合当作家庭背景音。</p>
+            <div class="card-meta"><span>片长 88 分钟</span><span>评分 8.6</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button">♡ 喜欢 <span class="cnt">93</span></button>
+              <button class="mini-btn js-fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="tom影院动画短片中的影院座椅与银幕" loading="lazy" width="800" height="500">
+            <span class="tag">动画短片</span>
+          </div>
+          <div class="card-body">
+            <h3>《小小的放映员》</h3>
+            <p>十六分钟的手绘动画，讲述一间老影院最后放映夜。tom影院将它作为合集的收尾篇目，与前面几部长片配合观看更完整。</p>
+            <div class="card-meta"><span>片长 16 分钟</span><span>评分 8.8</span></div>
+            <div class="card-actions">
+              <button class="mini-btn js-like" type="button">♡ 喜欢 <span class="cnt">141</span></button>
+              <button class="mini-btn js-fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="filters">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Library</span>
+        <h2>tom影院片库筛选：按类型与关键词找片</h2>
+        <p>片库按观影心情与影片类型做了双维度归类。你可以先点选标签快速缩小范围，也可以直接在搜索框里输入片名、导演或关键词，前端会即时给出匹配结果。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="剧情" type="button">剧情</button>
+        <button class="chip" data-cat="科幻" type="button">科幻</button>
+        <button class="chip" data-cat="喜剧" type="button">喜剧</button>
+        <button class="chip" data-cat="纪录片" type="button">纪录片</button>
+        <button class="chip" data-cat="动画" type="button">动画</button>
+        <div class="search-box">
+          <label for="libSearch" class="skip">搜索片库</label>
+          <input id="libSearch" type="search" placeholder="输入片名 / 导演 / 关键词">
+          <button id="libSearchBtn" type="button">筛选</button>
+        </div>
+      </div>
+      <div class="grid grid-4" id="libGrid">
+        <article class="card" data-cat="剧情" data-key="长夜未央 修复 城市 胶片">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="tom影院剧情片库中的夜间街道电影剧照" loading="lazy" width="700" height="440"><span class="tag">剧情</span></div>
+          <div class="card-body"><h3>长夜未央</h3><p>城市夜景与胶片修复，适合大屏观看。</p></div>
+        </article>
+        <article class="card" data-cat="科幻" data-key="轨道回声 硬科幻 太空 家庭">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="tom影院科幻片库中的星空与轨道视觉画面" loading="lazy" width="700" height="440"><span class="tag">科幻</span></div>
+          <div class="card-body"><h3>轨道回声</h3><p>硬科幻叙事，声音层次极为考究。</p></div>
+        </article>
+        <article class="card" data-cat="喜剧" data-key="彩排人生 喜剧 舞台 台词">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=700&q=70" alt="tom影院喜剧片库中的剧场舞台与观众席" loading="lazy" width="700" height="440"><span class="tag">喜剧</span></div>
+          <div class="card-body"><h3>彩排人生</h3><p>舞台喜剧，台词密集、节奏轻快。</p></div>
+        </article>
+        <article class="card" data-cat="纪录片" data-key="一座城的三点钟 纪录片 凌晨 城市">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=700&q=70" alt="tom影院纪录片片库中的清晨城市街景" loading="lazy" width="700" height="440"><span class="tag">纪录片</span></div>
+          <div class="card-body"><h3>一座城的三点钟</h3><p>四条线索并行，记录凌晨的城市。</p></div>
+        </article>
+        <article class="card" data-cat="动画" data-key="小小的放映员 动画 手绘 影院">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70" alt="tom影院动画片库中的手绘风格放映机画面" loading="lazy" width="700" height="440"><span class="tag">动画</span></div>
+          <div class="card-body"><h3>小小的放映员</h3><p>手绘动画短片，讲老影院的最后一夜。</p></div>
+        </article>
+        <article class="card" data-cat="剧情" data-key="潮汐之后 独立 海港 长镜头">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="tom影院独立剧情片中的海岸与树林远景" loading="lazy" width="700" height="440"><span class="tag">剧情</span></div>
+          <div class="card-body"><h3>潮汐之后</h3><p>海港故事，长镜头调度克制耐看。</p></div>
+        </article>
+        <article class="card" data-cat="科幻" data-key="静默频道 科幻 信号 小成本">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=70" alt="tom影院科幻片库中的暗色宇宙与信号光点" loading="lazy" width="700" height="440"><span class="tag">科幻</span></div>
+          <div class="card-body"><h3>静默频道</h3><p>小成本科幻，聚焦一次未知信号的接收。</p></div>
+        </article>
+        <article class="card" data-cat="纪录片" data-key="手艺的黄昏 纪录片 手工 匠人">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="tom影院纪录片片库中的匠人工作台与工具" loading="lazy" width="700" height="440"><span class="tag">纪录片</span></div>
+          <div class="card-body"><h3>手艺的黄昏</h3><p>记录三种正在消失的手工行当。</p></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="libEmpty" hidden>没有找到匹配的影片。试试更换类型标签，或用更短的关键词搜索。</p>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Experience</span>
+        <h2>为什么选择 tom影院作为你的日常观影入口</h2>
+        <p>观影体验由很多细节决定：开播前的加载速度、片源清晰度的稳定、声音与画面的匹配、以及看完之后还能不能找到继续看的线索。tom影院围绕这四件事做了系统性的优化。</p>
+      </div>
+      <div class="strip">
+        <div class="item">
+          <h3>影院模式 2.0</h3>
+          <p>自动调整界面亮度和环境光建议值，暗场景不再糊成一片，字幕对比度同步提升。</p>
+        </div>
+        <div class="item">
+          <h3>双档清晰度</h3>
+          <p>标准与低带宽两档自适应码率，弱网环境下优先保证播放连续性，切换无需重新加载。</p>
+        </div>
+        <div class="item">
+          <h3>专题影单</h3>
+          <p>由选片组按主题编排的连续观看顺序，附导演创作背景与观看提示，省掉挑选时间。</p>
+        </div>
+        <div class="item">
+          <h3>个人观影清单</h3>
+          <p>喜欢与收藏两类标记保存在本地，刷新后仍在，方便按心情随时续看。</p>
+        </div>
+      </div>
+      <div class="review-grid" style="margin-top:1.4rem">
+        <div class="panel">
+          <h3>tom影院的选片逻辑</h3>
+          <p>影院不是片源越多越好。tom影院的片库维护团队每周会做一次清洗：下架画质不达标的版本，替换为更清晰的修复源，并为每一部新入库的影片补上简短的观看提示。我们更希望用户打开页面后，能在十分钟内找到一部真正想看的影片，而不是在列表里反复滑动。</p>
+          <p>因此在分类上，tom影院没有采用单纯按年份排序的方式，而是把影片放进“类型 + 观影场景”的双维度网格里。比如同样标注为剧情类，适合深夜独看的小成本作品会与适合家庭同看的长片分列在不同的影单中。</p>
+          <div class="quote">选片组的经验是：让人犹豫的从来不是片源数量，而是缺少一条能顺着走下去的观看路径。</div>
+          <p>配合影单推荐，tom影院还会在影片详情页给出片长、节奏提示与声音风格说明。这些说明并不介入评价，只是帮助观众在开始之前就建立合理预期，减少中途放弃带来的挫败感。</p>
+        </div>
+        <div class="panel">
+          <h3>我们的数字</h3>
+          <ul class="clean-list">
+            <li>精编片源条目 12,600+，全部显示明确清晰度标签</li>
+            <li>专题影单 480 期，每期附观看顺序与时长提示</li>
+            <li>平均首帧加载时间 0.8 秒，弱网下自动降档</li>
+            <li>片库清洗周期每周一次，下架与替换同步公告</li>
+            <li>观影清单支持本地持久化，刷新与重启均可恢复</li>
+            <li>播放异常时提供一键切换清晰度入口</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Reading</span>
+        <h2>tom影院影评解读与观影笔记</h2>
+        <p>影评不是打分机器。tom影院的解读文字更关注影片的观看方式与感受层面，帮你判断“这部片适合什么时候、和谁一起看”。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="panel">
+          <h3>《长夜未央》修复版到底改了什么</h3>
+          <p>这次 4K 修复主要集中在三处：暗部噪点抑制、霓虹高光回收，以及字幕轨道的重新压制。修复后最明显的变化是雨夜段落，原先糊成一片的街道纵深变得可读，人物与背景的层次关系更清晰。</p>
+          <p>如果只在移动端小屏观看，建议开启外部亮度锁定，避免自动亮度把暗场压得过低。大屏观看时，tom影院的影院模式会自动给出环境光提示。</p>
+          <div class="card-actions">
+            <button class="mini-btn js-like" type="button">♡ 有帮助 <span class="cnt">42</span></button>
+            <button class="mini-btn js-copy" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="panel">
+          <h3>为什么《轨道回声》要用耳机看</h3>
+          <p>这部影片的信息密度几乎全部压在声音层：低轨道的舱体提示音、远距离通讯的延迟感、以及家庭环境音的逐渐消失。用耳机能听清三条声轨之间的先后关系，外放则会把这些细节揉在一起。</p>
+          <p>tom影院在详情页标注了“建议佩戴耳机”，并非营销话术。若使用外放，可以在播放面板里切换人声增强，取舍之后至少能保住对白清晰度。</p>
+          <div class="card-actions">
+            <button class="mini-btn js-like" type="button">♡ 有帮助 <span class="cnt">67</span></button>
+            <button class="mini-btn js-copy" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="panel">
+          <h3>主题影单怎么用才不浪费</h3>
+          <p>影单的价值在于顺序。tom影院的影单通常按“入口片—展开片—收尾短片”的节奏编排，先放一部容易进入的影片建立情绪，再用长篇展开主题，最后用短片收束。打乱顺序往往会让后半段的短片失去位置。</p>
+          <p>如果时间有限，可以只看看影单里的入口片与收尾短片，两端看完也能大致理解这一期的主题走向，这也是我们给忙时观众准备的折中方案。</p>
+          <div class="card-actions">
+            <button class="mini-btn js-like" type="button">♡ 有帮助 <span class="cnt">31</span></button>
+            <button class="mini-btn js-copy" type="button">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>关于 tom影院 的常见问题</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可以通过页面底部的入口提交反馈，选片组与技术支持会定期汇总处理。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button"><span>tom影院需要注册账号才能观看吗？</span><span class="ic">＋</span></button>
+          <div class="faq-a"><p>浏览片库、查看影单与阅读影评不需要注册。个人观影清单的喜欢与收藏标记保存在浏览器本地，无需账号即可保留，刷新页面后仍会恢复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button"><span>为什么同一部影片在不同设备上看起来亮度不同？</span><span class="ic">＋</span></button>
+          <div class="faq-a"><p>主要是屏幕的自动亮度策略差异。tom影院会在移动端提示锁定亮度，桌面端则建议在影院模式下关闭系统夜间色温，避免暗场被进一步压暗。手动调整一次后，观感差异会明显缩小。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button"><span>专题影单可以按自己的顺序看吗？</span><span class="ic">＋</span></button>
+          <div class="faq-a"><p>完全可以。影单推荐的顺序是为了让主题呈现更完整，但每一部影片都可以单独点击观看，收藏后也能在个人清单里按自己的节奏排列。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button"><span>片库多久更新一次，下架的片子还能找回吗？</span><span class="ic">＋</span></button>
+          <div class="faq-a"><p>片库每周清洗一次，热门新作通常每晚 20:00 上架。因画质升级而临时下架的影片会在替换完成后重新出现，已收藏的条目会保留在个人清单中并标注状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button"><span>如何提交想看的影片建议？</span><span class="ic">＋</span></button>
+          <div class="faq-a"><p>页面下方的反馈入口支持填写片名与推荐理由。选片组会按主题相关性、画质可得性两个维度评估，采纳结果会在片库更新公告中同步。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <span class="sec-tag" style="color:#d9f4ff">Join Us</span>
+        <h2>从今晚开始，享受 tom影院的清晰大屏观影</h2>
+        <p>选一部顺眼的片子，打开影院模式，把灯关掉。tom影院会替你处理清晰度、声轨与进度保存这些琐事，让你只需要专注在故事本身。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#hot">回到热映片单</a>
+          <button class="btn btn-ghost" id="openFeedback" type="button">提交片单建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="foot-logo"><span class="logo-mark" aria-hidden="true">T</span>tom影院</div>
+        <p>tom影院是面向中文用户的影院级观影平台，持续维护高清片源、专题影单与影评解读内容，让每一次打开页面都能直接进入观看状态。</p>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <a href="#hot">热映片单</a>
+        <a href="#filters">片库筛选</a>
+        <a href="#reviews">影评解读</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <a href="#features">观影体验</a>
+        <a href="#join">提交建议</a>
+        <a href="#top">返回顶部</a>
+      </div>
+      <div>
+        <h4>关注</h4>
+        <a href="#top">片库更新公告</a>
+        <a href="#top">影单每周刊</a>
+        <a href="#top">选片组手记</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 tom影院 · 保留所有权利</span>
+      <span>更新日期：2026/12/03 · 每晚 20:00 片库同步</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" type="button">关闭</button>
+    <h3 id="modalTitle">提交片单建议</h3>
+    <p>告诉我们你想在 tom影院看到哪一部影片，选片组会按主题相关性与画质可得性进行评估。</p>
+    <label for="fbText" class="skip">建议内容</label>
+    <textarea id="fbText" placeholder="例如：希望上架某部修复版经典影片，并说明推荐理由"></textarea>
+    <div class="card-actions" style="margin-top:.9rem">
+      <button class="btn btn-primary" id="fbSubmit" type="button">提交建议</button>
+      <button class="btn btn-ghost" id="fbCancel" type="button" style="background:#eef4ff;color:var(--brand);border-color:#cfe0fb">稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && nav.classList.contains('open')){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.js-like');
+    if(like){
+      var cnt = like.querySelector('.cnt');
+      var n = parseInt(cnt.textContent, 10) || 0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        cnt.textContent = n - 1;
+        like.innerHTML = '♡ 喜欢 <span class="cnt">' + (n - 1) + '</span>';
+      }else{
+        like.classList.add('liked');
+        like.innerHTML = '♥ 已喜欢 <span class="cnt">' + (n + 1) + '</span>';
+      }
+      return;
+    }
+
+    /* 收藏 */
+    var fav = e.target.closest('.js-fav');
+    if(fav){
+      var on = fav.classList.toggle('on');
+      fav.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入 tom影院观影清单' : '已从观影清单移除');
+      return;
+    }
+
+    /* 复制链接 */
+    var cp = e.target.closest('.js-copy');
+    if(cp){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('观影笔记链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('观影笔记链接已复制'); }catch(err){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+
+    /* FAQ 展开折叠 */
+    var q = e.target.closest('.faq-q');
+    if(q){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(el){ el.classList.remove('open'); });
+      if(!isOpen){ item.classList.add('open'); }
+      return;
+    }
+  });
+
+  /* 片库筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip[data-cat]');
+  var cards = document.querySelectorAll('#libGrid .card');
+  var emptyTip = document.getElementById('libEmpty');
+  var searchInput = document.getElementById('libSearch');
+  var searchBtn = document.getElementById('libSearchBtn');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var kwOk = !kw || key.toLowerCase().indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(shown === 0){
+      emptyTip.hidden = false;
+    }else{
+      emptyTip.hidden = true;
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+  if(searchBtn){
+    searchBtn.addEventListener('click', function(){
+      applyFilter();
+      var kw = searchInput.value.trim();
+      showToast(kw ? '已按“' + kw + '”筛选 tom影院片库' : '已重置筛选条件');
+    });
+  }
+
+  /* 反馈弹窗 */
+  var mask = document.getElementById('modalMask');
+  var openBtn = document.getElementById('openFeedback');
+  function openModal(){ mask.classList.add('show'); document.getElementById('modalClose').focus(); }
+  function closeModal(){ mask.classList.remove('show'); }
+  if(openBtn) openBtn.addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('fbCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('fbSubmit').addEventListener('click', function(){
+    var val = document.getElementById('fbText').value.trim();
+    if(!val){ showToast('请先写下你推荐的影片名称'); return; }
+    document.getElementById('fbText').value = '';
+    closeModal();
+    showToast('建议已提交，选片组会尽快评估');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
